@@ -39,7 +39,7 @@
     "@kronos-integration/service-health": "^8.1.16",
     "@kronos-integration/service-http": "^14.0.33",
     "@kronos-integration/service-ldap": "^6.1.1",
-    "@kronos-integration/service-swarm": "^4.0.78",
+    "@kronos-integration/service-swarm": "^4.0.101",
     "execa": "^10.2.0"
   },
   "devDependencies": {
@@ -50,7 +50,7 @@
     "ava": "^8.6.1",
     "c8": "^12.0.0",
     "got": "^16.1.0",
-    "mf-hosting": "^3.2.0",
+    "mf-hosting": "^3.2.3",
     "npm-pkgbuild": "^22.3.23",
     "semantic-release": "^26.0.3"
   },
